@@ -1,0 +1,421 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B7000001201D0000001A0001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7000002201D0000001A0001 /* AppDelegate.swift */; };
+		B7000003201D0000001A0002 /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7000004201D0000001A0002 /* GameViewController.swift */; };
+		B7000005201D0000001A0003 /* GameScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = B7000006201D0000001A0003 /* GameScene.sks */; };
+		B7000007201D0000001A0004 /* Actions.sks in Resources */ = {isa = PBXBuildFile; fileRef = B7000008201D0000001A0004 /* Actions.sks */; };
+		B7000009201D0000001A0005 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = B700000A201D0000001A0005 /* GameScene.swift */; };
+		B700000B201D0000001A0006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B700000C201D0000001A0006 /* Assets.xcassets */; };
+		B700000D201D0000001A0007 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B700000E201D0000001A0007 /* LaunchScreen.storyboard */; };
+		B700000F201D0000001A0008 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B7000010201D0000001A0008 /* Main.storyboard */; };
+		B7000011201D0000001A0009 /* GameGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7000012201D0000001A0009 /* GameGrid.swift */; };
+		B7000013201D0000001A000A /* BlockShape.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7000014201D0000001A000A /* BlockShape.swift */; };
+		B7000015201D0000001A000B /* Block3D.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7000016201D0000001A000B /* Block3D.swift */; };
+		B7000017201D0000001A000C /* PreviewNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7000018201D0000001A000C /* PreviewNode.swift */; };
+		B7000019201D0000001A000D /* SpaceBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = B700001A201D0000001A000D /* SpaceBackground.swift */; };
+		B700001B201D0000001A000E /* GameStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = B700001C201D0000001A000E /* GameStats.swift */; };
+		B700001D201D0000001A000F /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B700001E201D0000001A000F /* SoundManager.swift */; };
+		B700001F201D0000001A0010 /* MIDIPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7000020201D0000001A0010 /* MIDIPlayer.swift */; };
+		B7000021201D0000001A0011 /* AudioConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7000022201D0000001A0011 /* AudioConfig.swift */; };
+		B7000023201D0000001A0012 /* ff1underwaterpalace.mid in Resources */ = {isa = PBXBuildFile; fileRef = B7000024201D0000001A0012 /* ff1underwaterpalace.mid */; };
+		B7000025201D0000001A0013 /* tantegel-castle.mid in Resources */ = {isa = PBXBuildFile; fileRef = B7000026201D0000001A0013 /* tantegel-castle.mid */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B7000027201D0000001A0014 /* Blocky.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Blocky.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B7000002201D0000001A0001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B7000004201D0000001A0002 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+		B7000006201D0000001A0003 /* GameScene.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = GameScene.sks; sourceTree = "<group>"; };
+		B7000008201D0000001A0004 /* Actions.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = Actions.sks; sourceTree = "<group>"; };
+		B700000A201D0000001A0005 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		B700000C201D0000001A0006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B7000028201D0000001A0015 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		B7000029201D0000001A0016 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		B700002A201D0000001A0017 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B7000012201D0000001A0009 /* GameGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameGrid.swift; sourceTree = "<group>"; };
+		B7000014201D0000001A000A /* BlockShape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockShape.swift; sourceTree = "<group>"; };
+		B7000016201D0000001A000B /* Block3D.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Block3D.swift; sourceTree = "<group>"; };
+		B7000018201D0000001A000C /* PreviewNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewNode.swift; sourceTree = "<group>"; };
+		B700001A201D0000001A000D /* SpaceBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpaceBackground.swift; sourceTree = "<group>"; };
+		B700001C201D0000001A000E /* GameStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStats.swift; sourceTree = "<group>"; };
+		B700001E201D0000001A000F /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
+		B7000020201D0000001A0010 /* MIDIPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIPlayer.swift; sourceTree = "<group>"; };
+		B7000022201D0000001A0011 /* AudioConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioConfig.swift; sourceTree = "<group>"; };
+		B7000024201D0000001A0012 /* ff1underwaterpalace.mid */ = {isa = PBXFileReference; lastKnownFileType = audio.midi; path = ff1underwaterpalace.mid; sourceTree = "<group>"; };
+		B7000026201D0000001A0013 /* tantegel-castle.mid */ = {isa = PBXFileReference; lastKnownFileType = audio.midi; path = "tantegel-castle.mid"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B700002B201D0000001A0018 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B700002C201D0000001A0019 = {
+			isa = PBXGroup;
+			children = (
+				B700002D201D0000001A001A /* Blocky */,
+				B700002E201D0000001A001B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B700002E201D0000001A001B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B7000027201D0000001A0014 /* Blocky.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B700002D201D0000001A001A /* Blocky */ = {
+			isa = PBXGroup;
+			children = (
+				B7000002201D0000001A0001 /* AppDelegate.swift */,
+				B7000004201D0000001A0002 /* GameViewController.swift */,
+				B700000A201D0000001A0005 /* GameScene.swift */,
+				B7000006201D0000001A0003 /* GameScene.sks */,
+				B7000008201D0000001A0004 /* Actions.sks */,
+				B7000012201D0000001A0009 /* GameGrid.swift */,
+				B7000014201D0000001A000A /* BlockShape.swift */,
+				B7000016201D0000001A000B /* Block3D.swift */,
+				B7000018201D0000001A000C /* PreviewNode.swift */,
+				B700001A201D0000001A000D /* SpaceBackground.swift */,
+				B700001C201D0000001A000E /* GameStats.swift */,
+				B700001E201D0000001A000F /* SoundManager.swift */,
+				B7000020201D0000001A0010 /* MIDIPlayer.swift */,
+				B7000022201D0000001A0011 /* AudioConfig.swift */,
+				B7000024201D0000001A0012 /* ff1underwaterpalace.mid */,
+				B7000026201D0000001A0013 /* tantegel-castle.mid */,
+				B700000C201D0000001A0006 /* Assets.xcassets */,
+				B700000E201D0000001A0007 /* LaunchScreen.storyboard */,
+				B7000010201D0000001A0008 /* Main.storyboard */,
+				B700002A201D0000001A0017 /* Info.plist */,
+			);
+			path = Blocky;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B700002F201D0000001A001C /* Blocky */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B7000030201D0000001A001D /* Build configuration list for PBXNativeTarget "Blocky" */;
+			buildPhases = (
+				B7000031201D0000001A001E /* Sources */,
+				B700002B201D0000001A0018 /* Frameworks */,
+				B7000032201D0000001A001F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Blocky;
+			productName = Blocky;
+			productReference = B7000027201D0000001A0014 /* Blocky.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B7000033201D0000001A0020 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					B700002F201D0000001A001C = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = B7000034201D0000001A0021 /* Build configuration list for PBXProject "Blocky" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B700002C201D0000001A0019;
+			productRefGroup = B700002E201D0000001A001B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B700002F201D0000001A001C /* Blocky */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B7000032201D0000001A001F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B7000005201D0000001A0003 /* GameScene.sks in Resources */,
+				B7000007201D0000001A0004 /* Actions.sks in Resources */,
+				B700000B201D0000001A0006 /* Assets.xcassets in Resources */,
+				B700000D201D0000001A0007 /* LaunchScreen.storyboard in Resources */,
+				B700000F201D0000001A0008 /* Main.storyboard in Resources */,
+				B7000023201D0000001A0012 /* ff1underwaterpalace.mid in Resources */,
+				B7000025201D0000001A0013 /* tantegel-castle.mid in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B7000031201D0000001A001E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B7000001201D0000001A0001 /* AppDelegate.swift in Sources */,
+				B7000003201D0000001A0002 /* GameViewController.swift in Sources */,
+				B7000009201D0000001A0005 /* GameScene.swift in Sources */,
+				B7000011201D0000001A0009 /* GameGrid.swift in Sources */,
+				B7000013201D0000001A000A /* BlockShape.swift in Sources */,
+				B7000015201D0000001A000B /* Block3D.swift in Sources */,
+				B7000017201D0000001A000C /* PreviewNode.swift in Sources */,
+				B7000019201D0000001A000D /* SpaceBackground.swift in Sources */,
+				B700001B201D0000001A000E /* GameStats.swift in Sources */,
+				B700001D201D0000001A000F /* SoundManager.swift in Sources */,
+				B700001F201D0000001A0010 /* MIDIPlayer.swift in Sources */,
+				B7000021201D0000001A0011 /* AudioConfig.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		B700000E201D0000001A0007 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				B7000028201D0000001A0015 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		B7000010201D0000001A0008 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				B7000029201D0000001A0016 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		B7000035201D0000001A0022 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B7000036201D0000001A0023 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B7000037201D0000001A0024 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Blocky/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.cloudx.Blocky;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B7000038201D0000001A0025 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Blocky/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.cloudx.Blocky;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B7000034201D0000001A0021 /* Build configuration list for PBXProject "Blocky" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B7000035201D0000001A0022 /* Debug */,
+				B7000036201D0000001A0023 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B7000030201D0000001A001D /* Build configuration list for PBXNativeTarget "Blocky" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B7000037201D0000001A0024 /* Debug */,
+				B7000038201D0000001A0025 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B7000033201D0000001A0020 /* Project object */;
+}
+
